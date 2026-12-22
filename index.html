@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bayazit Fußball-Chronik</title>
+<meta name="description" content="Sieger, Torschützenkönige und Turnierpläne.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Bayazit Fußball-Chronik">
+<meta property="og:description" content="Sieger, Torschützenkönige und Turnierpläne.">
+<meta property="og:url" content="https://chronik.kompassapps.de/">
+<meta property="og:image" content="https://chronik.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#111111">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/chronik-180.png">
@@ -1306,5 +1316,9 @@ applyTheme();
 
 render();
 </script>
+<script src="kompass-start.js"></script>
+<script src="kompass-farben.js"></script>
+<script>if("serviceWorker" in navigator&&location.protocol==="https:"&&/kompassapps\.de$/.test(location.hostname))navigator.serviceWorker.register("sw.js").catch(function(){})</script>
+<style id="schmal">@media(max-width:380px){.bar1{gap:6px;padding-left:8px;padding-right:8px}.brand{font-size:13px;min-width:0;overflow:hidden}}</style>
 </body>
 </html>
